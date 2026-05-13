@@ -1,5 +1,5 @@
 import Foundation
-import GRDBSQLite
+import GRDBSQLCipher
 import StructuredQueriesCore
 
 @usableFromInline

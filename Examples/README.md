@@ -1,3 +1,5 @@
+### This is a managed fork of the main sqlite-data project that automatically enables SQLCipher encryption via sqlcipher/GRDB.swift package.
+
 # Examples
 
 This directory holds many case studies and applications to demonstrate solving various problems 
